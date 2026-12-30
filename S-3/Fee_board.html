@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        console.log("======== TASK 1: ARITHMETIC ====");
+
+        monthlyFee = 1800;
+
+        let months = 6;
+        let siblingDiscount = 10;
+        let lateDays = 4;
+        let lateFeePerDay = 50;
+
+        let totalFee = monthlyFee * months;
+
+        let discountAmount = totalFee * siblingDiscount / 100;
+
+        let lateFee = lateDays * lateFeePerDay;
+
+        let netPayable = totalFee - discountAmount + lateFee;
+
+
+        console.log(" Total Fee:", totalFee);
+        console.log(" Sibling Discount:", discountAmount);
+        console.log(" Late Fee:", lateFee);
+        console.log("Net Payable:", netPayable);
+
+
+
+        console.log("===== TASK 2: LOGICAL OPERATORS =====");
+
+        let attendancePercent = 80;
+        let feePaid = true;
+        let hasPermission = false;
+
+        let canWriteTest =
+            (attendancePercent >= 75 && feePaid === true)
+            || hasPermission;
+
+        console.log("Student 1:", canWriteTest);
+
+
+        // Student 2
+        attendancePercent = 70;
+        feePaid = false;
+        hasPermission = true;
+
+        canWriteTest =
+            (attendancePercent >= 75 && feePaid === true)
+            || hasPermission;
+
+        console.log("Student 2:", canWriteTest);
+
+
+        // Student 3
+        attendancePercent = 60;
+        feePaid = true;
+        hasPermission = false;
+
+        canWriteTest =
+            (attendancePercent >= 75 && feePaid === true)
+            || hasPermission;
+
+        console.log("Student 3:", canWriteTest);
+
+
+        console.log(" ===== Task 3: Fee band ====");
+
+
+        console.log("===== TASK 3: FEE BAND =====");
+
+        let fee = 1200;
+        let paidStatus = true;
+
+        if (fee < 1500) {
+            console.log("Basic");
+        } else if (fee <= 2500) {
+            console.log("Standard");
+        } else {
+            console.log("Premium");
+        }
+
+        console.log(paidStatus ? "Paid" : "Due");
+
+
+        // Test 1800
+        fee = 1800;
+        paidStatus = false;
+
+        if (fee < 1500) {
+            console.log("Basic");
+        } else if (fee <= 2500) {
+            console.log("Standard");
+        } else {
+            console.log("Premium");
+        }
+
+        console.log(paidStatus ? "Paid" : "Due");
+
+
+        // Test 2500
+        fee = 2500;
+        paidStatus = true;
+
+        if (fee < 1500) {
+            console.log("Basic");
+        } else if (fee <= 2500) {
+            console.log("Standard");
+        } else {
+            console.log("Premium");
+        }
+
+        console.log(paidStatus ? "Paid" : "Due");
+
+
+        // Test 3000
+        fee = 3000;
+        paidStatus = false;
+
+        if (fee < 1500) {
+            console.log("Basic");
+        } else if (fee <= 2500) {
+            console.log("Standard");
+        } else {
+            console.log("Premium");
+        }
+
+        console.log(paidStatus ? "Paid" : "Due");
+
+
+        console.log("===== TASK 4: TRUTHY AND FALSY =====");
+
+        let value;
+
+        value = 0;
+        console.log("0:", value ? "truthy" : "falsy");
+
+        value = "";
+        console.log("Empty string:", value ? "truthy" : "falsy");
+
+        value = "0";
+        console.log("String zero:", value ? "truthy" : "falsy");
+
+        value = null;
+        console.log("null:", value ? "truthy" : "falsy");
+
+        value = undefined;
+        console.log("undefined:", value ? "truthy" : "falsy");
+
+        value = NaN;
+        console.log("NaN:", value ? "truthy" : "falsy");
+
+        value = [];
+        console.log("Empty array:", value ? "truthy" : "falsy");
+
+        value = "Aarav";
+        console.log("Aarav:", value ? "truthy" : "falsy");
+
+    </script>
+</body>
+
+</html>
